@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Plant - Urban Jungle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🌿</div>
+                <div class="logo-text">Urban Jungle</div>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Shop</a>
+                <a href="#" class="nav-link">About</a>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-icon-btn">
+                    <div class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M17.5 17.5L13.8833 13.8833" stroke="#0a0a0a" stroke-width="1.66667"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M9.16667 15.8333C12.8486 15.8333 15.8333 12.8486 15.8333 9.16667C15.8333 5.48477 12.8486 2.5 9.16667 2.5C5.48477 2.5 2.5 5.48477 2.5 9.16667C2.5 12.8486 5.48477 15.8333 9.16667 15.8333Z"
+                                stroke="#0a0a0a" stroke-width="1.66667" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </button>
+                <button class="nav-icon-btn">
+                    <div class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path
+                                d="M6.66659 16.3305C7.12682 16.3305 7.49992 15.9574 7.49992 15.4972C7.49992 15.0369 7.12682 14.6638 6.66659 14.6638C6.20635 14.6638 5.83325 15.0369 5.83325 15.4972C5.83325 15.9574 6.20635 16.3305 6.66659 16.3305Z"
+                                stroke="#0a0a0a" stroke-width="1.66667" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M15.8333 16.3305C16.2936 16.3305 16.6667 15.9574 16.6667 15.4972C16.6667 15.0369 16.2936 14.6638 15.8333 14.6638C15.3731 14.6638 15 15.0369 15 15.4972C15 15.9574 15.3731 16.3305 15.8333 16.3305Z"
+                                stroke="#0a0a0a" stroke-width="1.66667" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M1.7085 9.70549H3.37516L5.59183 20.0555C5.67314 20.4345 5.88405 20.7734 6.18826 21.0137C6.49246 21.254 6.87092 21.3808 7.2585 21.3722H15.4085C15.7878 21.3715 16.1556 21.2416 16.451 21.0037C16.7465 20.7658 16.9519 20.4343 17.0335 20.0638L18.4085 13.8722H4.26683"
+                                stroke="#0a0a0a" stroke-width="1.66667" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="cart-badge">2</div>
+                </button>
+                <button class="burger-menu-btn" id="burgerMenuBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="product-detail-page">
+        <div class="product-detail-container">
+            <div class="product-detail-main">
+                <div class="product-detail-image-section">
+                    <div class="product-detail-image-wrapper">
+                        <img src="../assets/2a433e90-51dd-48d6-a111-1df5b9c8c054.jpg" alt="Snake Plant"
+                            id="productDetailImage" />
+                        <div class="product-badge low-light">LOW LIGHT</div>
+                    </div>
+                </div>
+
+                <div class="product-detail-info">
+                    <p class="product-category" id="productDetailCategory">SUCCESS PLANT</p>
+                    <h1 class="product-detail-title" id="productDetailTitle">Snake Plant</h1>
+                    <p class="product-scientific-name" id="productDetailScientific" style="display: none;"></p>
+                    <p class="product-detail-price" id="productDetailPrice">$28.00</p>
+
+                    <div class="product-rating">
+                        <div class="stars">
+                            <span>★★★★★</span>
+                        </div>
+                        <span class="reviews-count">289 Reviews</span>
+                    </div>
+
+                    <p class="product-description" id="productDetailDescription">
+                        The Snake Plant is one of the most resilient houseplants available. Perfect for beginners and
+                        low-light spaces.
+                    </p>
+
+                    <div class="product-care-icons">
+                        <div class="care-icon-item">
+                            <div class="care-icon-circle care-icon" data-care-type="water">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#0a0a0a" stroke-width="2" />
+                                    <path d="M2 17L12 22L22 17" stroke="#0a0a0a" stroke-width="2" />
+                                    <path d="M2 12L12 17L22 12" stroke="#0a0a0a" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <span>Water</span>
+                        </div>
+                        <div class="care-icon-item">
+                            <div class="care-icon-circle care-icon" data-care-type="light">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="5" stroke="#0a0a0a" stroke-width="2" />
+                                    <path
+                                        d="M12 1V3M12 21V23M23 12H21M3 12H1M19.07 4.93L17.66 6.34M6.34 17.66L4.93 19.07M19.07 19.07L17.66 17.66M6.34 6.34L4.93 4.93"
+                                        stroke="#0a0a0a" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <span>Light</span>
+                        </div>
+                        <div class="care-icon-item">
+                            <div class="care-icon-circle care-icon" data-care-type="temperature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M12 2V6M12 18V22M4 12H8M16 12H20M19.07 4.93L16.24 7.76M7.76 16.24L4.93 19.07M19.07 19.07L16.24 16.24M7.76 7.76L4.93 4.93"
+                                        stroke="#0a0a0a" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <span>Temp</span>
+                        </div>
+                    </div>
+
+                    <div class="product-size-selection">
+                        <p class="size-label">Select Size</p>
+                        <div class="size-buttons">
+                            <button class="size-btn" data-size="small">Small (5")</button>
+                            <button class="size-btn" data-size="medium">Medium (8")</button>
+                            <button class="size-btn" data-size="large">Large (12")</button>
+                        </div>
+                    </div>
+
+                    <div class="product-add-to-cart">
+                        <div class="quantity-selector">
+                            <button class="quantity-btn" id="decreaseQty">−</button>
+                            <span class="quantity-value" id="quantityValue">1</span>
+                            <button class="quantity-btn" id="increaseQty">+</button>
+                        </div>
+                        <button class="add-to-cart-btn" id="addToCartBtn">
+                            Add to Cart
+                            <span>→</span>
+                        </button>
+                    </div>
+
+                    <div class="shipping-info">
+                        <div class="shipping-icon">🚚</div>
+                        <div class="shipping-text">
+                            <p class="shipping-title">Free shipping on orders over $75</p>
+                            <p class="shipping-desc">Plants are carefully packaged to guarantee safe delivery straight
+                                to
+                                your door.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-about-section">
+                <div class="product-about-content">
+                    <h2 class="about-title">About the Plant</h2>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">🌿</div>
+                            <div class="feature-text">
+                                <h3>Air Purifying</h3>
+                                <p>Removes toxins and produces oxygen at night</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">💧</div>
+                            <div class="feature-text">
+                                <h3>Drought Tolerant</h3>
+                                <p>Can survive weeks without water</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">🌑</div>
+                            <div class="feature-text">
+                                <h3>Low Light</h3>
+                                <p>Thrives even in darker corners</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-about-image">
+                    <img src="../assets/2a433e90-51dd-48d6-a111-1df5b9c8c054.jpg" alt="Snake Plant" />
+                </div>
+            </div>
+
+            <div class="product-reviews-section">
+                <div class="reviews-header">
+                    <div>
+                        <h2 class="reviews-title">Reviews</h2>
+                        <p class="reviews-subtitle">Based on 289 reviews</p>
+                    </div>
+                    <button class="write-review-btn">Write a review →</button>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <h3 class="review-title">Arrived perfectly healthy!</h3>
+                        <p class="review-text">It was worried about ordering a plant, but this packaging is great and it
+                            survived a jungle test ride along the way.</p>
+                        <div class="review-author">
+                            <span>Sarah • sarahBuyer</span>
+                            <span>June 14</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <h3 class="review-title">Huge leaves</h3>
+                        <p class="review-text">Much bigger than I expected for the price. It is insanely beautiful not
+                            tiny.
+                            Very happy with it.</p>
+                        <div class="review-author">
+                            <span>Jason • GardenBuyer</span>
+                            <span>June 7</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★☆</div>
+                        <h3 class="review-title">Beautiful plant</h3>
+                        <p class="review-text">The plant is gorgeous. Took a little to heal in bed to perk up after the
+                            journey, but now it's thriving.</p>
+                        <div class="review-author">
+                            <span>Emma • emileBuyer</span>
+                            <span>June 3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer product-detail-footer">
+            <div class="footer-wrapper">
+                <div class="footer-simple-content">
+                    <div class="footer-logo-center">🌿</div>
+                    <p class="footer-copyright-center">© 2026 Urban Jungle. Growing happiness.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-overlay"></div>
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <p class="mobile-menu-title">Menu</p>
+                <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="mobile-menu-nav">
+                <a href="index.html" class="mobile-menu-link">Home</a>
+                <a href="#" class="mobile-menu-link">Shop</a>
+                <a href="#" class="mobile-menu-link">Care Guide</a>
+                <a href="#" class="mobile-menu-link">Contact</a>
+            </nav>
+            <div class="mobile-menu-footer">
+                <button class="mobile-menu-account">
+                    <span>My Account</span>
+                    <span class="arrow">→</span>
+                </button>
+                <button class="mobile-menu-cart">
+                    <span>Cart (2 items)</span>
+                    <span class="price">$48.00</span>
+                </button>
+                <div class="mobile-menu-social">
+                    <button class="social-btn"></button>
+                    <button class="social-btn"></button>
+                </div>
+                <p class="mobile-menu-copyright">© 2026 URBAN JUNGLE</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../api/api.js"></script>
+    <script src="product-detail.js"></script>
+</body>
+
+</html>

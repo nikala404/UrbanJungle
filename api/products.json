@@ -1,0 +1,106 @@
+{
+  "products": [
+    {
+      "id": "snake-plant",
+      "name": "Snake Plant",
+      "scientificName": "Sansevieria trifasciata",
+      "price": 28.00,
+      "image": "../assets/2a433e90-51dd-48d6-a111-1df5b9c8c054.jpg",
+      "description": "The Snake Plant is one of the most resilient houseplants available. Perfect for beginners and low-light spaces.",
+      "category": "SUCCESS PLANT",
+      "care": {
+        "light": "Low to bright indirect light",
+        "water": "Water every 2-3 weeks",
+        "humidity": "Low humidity",
+        "temperature": "60-85°F"
+      },
+      "sizes": ["small", "medium", "large"],
+      "inStock": true
+    },
+    {
+      "id": "fiddle-leaf-fig",
+      "name": "Fiddle Leaf Fig",
+      "scientificName": "Ficus lyrata",
+      "price": 45.00,
+      "image": "../assets/3c511907-ef4f-4d5b-9ba1-7cdc130d93bd.jpg",
+      "description": "A stunning statement plant with large, violin-shaped leaves. Perfect for bright, indirect light.",
+      "category": "BESTSELLER",
+      "care": {
+        "light": "Bright indirect light",
+        "water": "Water weekly",
+        "humidity": "Moderate humidity",
+        "temperature": "65-75°F"
+      },
+      "sizes": ["medium", "large"],
+      "inStock": true
+    },
+    {
+      "id": "monstera",
+      "name": "Monstera Deliciosa",
+      "scientificName": "Monstera deliciosa",
+      "price": 35.00,
+      "image": "../assets/d0b746fc-aca1-4d84-8f65-d0b1c362b006.jpg",
+      "description": "The iconic Swiss cheese plant with its distinctive split leaves. A must-have for any plant enthusiast.",
+      "category": "POPULAR",
+      "care": {
+        "light": "Bright indirect light",
+        "water": "Water every 1-2 weeks",
+        "humidity": "High humidity",
+        "temperature": "65-80°F"
+      },
+      "sizes": ["small", "medium", "large"],
+      "inStock": true
+    },
+    {
+      "id": "rubber-plant",
+      "name": "Rubber Plant",
+      "scientificName": "Ficus elastica",
+      "price": 32.00,
+      "image": "../assets/5d3296df-a571-44f7-abb6-4fd21027f543.jpg",
+      "description": "A low-maintenance plant with glossy, dark green leaves. Great for purifying indoor air.",
+      "category": "AIR PURIFYING",
+      "care": {
+        "light": "Bright indirect light",
+        "water": "Water weekly",
+        "humidity": "Moderate humidity",
+        "temperature": "60-75°F"
+      },
+      "sizes": ["small", "medium", "large"],
+      "inStock": true
+    },
+    {
+      "id": "peace-lily",
+      "name": "Peace Lily",
+      "scientificName": "Spathiphyllum",
+      "price": 22.00,
+      "image": "../assets/a39e60da-f025-4d46-b675-2b4c22a0f1b8.jpg",
+      "description": "Elegant white blooms and glossy leaves. One of the best plants for low-light conditions.",
+      "category": "LOW LIGHT",
+      "care": {
+        "light": "Low to medium indirect light",
+        "water": "Water weekly",
+        "humidity": "High humidity",
+        "temperature": "65-80°F"
+      },
+      "sizes": ["small", "medium"],
+      "inStock": true
+    },
+    {
+      "id": "pothos",
+      "name": "Golden Pothos",
+      "scientificName": "Epipremnum aureum",
+      "price": 18.00,
+      "image": "../assets/910ff7ae-18f8-4378-8e2b-7c6934d000e8.jpg",
+      "description": "A trailing vine with heart-shaped leaves. Perfect for hanging baskets and beginner plant parents.",
+      "category": "EASY CARE",
+      "care": {
+        "light": "Low to bright indirect light",
+        "water": "Water every 1-2 weeks",
+        "humidity": "Moderate humidity",
+        "temperature": "65-85°F"
+      },
+      "sizes": ["small", "medium"],
+      "inStock": true
+    }
+  ]
+}
